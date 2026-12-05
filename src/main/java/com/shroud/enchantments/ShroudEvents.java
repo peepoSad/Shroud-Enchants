@@ -7,9 +7,11 @@ import java.util.UUID;
 
 import net.minecraft.core.Holder;
 import net.minecraft.core.component.DataComponents;
+import net.minecraft.core.particles.ParticleTypes;
 import net.minecraft.core.registries.Registries;
 import net.minecraft.resources.Identifier;
 import net.minecraft.resources.ResourceKey;
+import net.minecraft.server.level.ServerLevel;
 import net.minecraft.world.effect.MobEffectInstance;
 import net.minecraft.world.effect.MobEffects;
 import net.minecraft.world.entity.Entity;
@@ -115,6 +117,20 @@ public class ShroudEvents {
             if (mob.getTarget() == player) {
                 mob.setTarget(null);
             }
+        }
+
+        if (player.level() instanceof ServerLevel serverLevel) {
+            serverLevel.sendParticles(
+                    ParticleTypes.LARGE_SMOKE,
+                    player.getX(),
+                    player.getY(0.5),
+                    player.getZ(),
+                    30,
+                    0.35,
+                    0.55,
+                    0.35,
+                    0.03
+            );
         }
     }
 

@@ -8,6 +8,8 @@ Shroud is available at levels I–III for swords and bows. Obtain it through the
 
 When you kill a mob while holding a Shroud-enchanted sword or bow in your main hand, you become invisible for one second per enchantment level. Your armor and held items are hidden while Shroud is active. Nearby mobs targeting you lose their target, and mobs cannot newly target you until Shroud wears off.
 
+Each Shroud activation or refresh produces a brief burst of large smoke around your torso that nearby players can see. The effect is the same at all three levels.
+
 ## Void Step
 
 Each End City treasure chest generates exactly one Void Step enchanted book alongside its vanilla loot when its contents first generate. Void Step is unavailable through standard enchanting tables, villager trades, fishing, and generic enchanted loot.
